@@ -1,0 +1,938 @@
+{
+  "profile": {
+    "name": "Abhay Gaur",
+    "short": "Abhay",
+    "role": "Software developer & product builder",
+    "studio": "Longai Industries",
+    "studioUrl": "https://longai-industries.pages.dev/",
+    "tagline": "I build calm, useful software: desktop apps, mobile apps and websites that make life a little better.",
+    "mission": "Building scalable solutions that solve real problems, empower people, create opportunity and improve lives globally.",
+    "roles": [
+      "Software Developer",
+      "Problem Solver",
+      "Open-source Contributor",
+      "Product Designer",
+      "Basketball Hooper",
+      "Cafe-hopper"
+    ],
+    "email": "chensukhgaur444@gmail.com",
+    "github": "https://github.com/snehccurry",
+    "linkedin": "https://www.linkedin.com/in/connectwithabhay/",
+    "stats": [
+      {
+        "value": 20,
+        "suffix": "+",
+        "label": "Apps built & open-sourced"
+      },
+      {
+        "value": 13,
+        "suffix": "",
+        "label": "Projects in this portfolio"
+      },
+      {
+        "value": 3,
+        "suffix": "",
+        "label": "Desktop OSes shipped to"
+      },
+      {
+        "value": 0,
+        "suffix": "",
+        "label": "Trackers in my apps"
+      }
+    ],
+    "skills": [
+      {
+        "group": "Apps",
+        "items": [
+          "Flutter",
+          "Dart",
+          "Python",
+          "PySide6 / Qt",
+          "Tkinter"
+        ]
+      },
+      {
+        "group": "Web",
+        "items": [
+          "React",
+          "TypeScript",
+          "GSAP",
+          "Vite",
+          "HTML & CSS"
+        ]
+      },
+      {
+        "group": "Backend",
+        "items": [
+          "Appwrite",
+          "Firebase",
+          "SQLite",
+          "REST",
+          "Razorpay & Play Billing"
+        ]
+      },
+      {
+        "group": "Craft",
+        "items": [
+          "Product design",
+          "Motion",
+          "Windows internals",
+          "Testing (pytest)",
+          "CI / releases"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "year": "Early days",
+        "title": "Small Python tools",
+        "body": "Started with scripts that fixed my own problems, like a laptop that ran too hot. Those scripts became PC Cooler."
+      },
+      {
+        "year": "Open source",
+        "title": "Heema & desktop UI",
+        "body": "Built Heema, a Windows-style skin for Tkinter, so small Python tools could look current."
+      },
+      {
+        "year": "Mobile",
+        "title": "Flutter apps for students",
+        "body": "Smart Sect: an opportunities feed, jobs with fair pay floors, a college roadmap and an on-device ATS check."
+      },
+      {
+        "year": "Studio",
+        "title": "Longai Industries",
+        "body": "Started an independent studio for products, experiments and websites built for other people, such as Duefree."
+      },
+      {
+        "year": "Now",
+        "title": "Version 2.0 of everything",
+        "body": "Rebuilt Madhura, PC Cooler and Workspace Manager as full PySide6 apps with tests, CI and signed releases on the way."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "smart-sect",
+      "name": "Smart Sect",
+      "tagline": "Opportunities come to you.",
+      "category": "Mobile app",
+      "platforms": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "kind": "product",
+      "status": "Building",
+      "accent": "#4F6BFF",
+      "featured": true,
+      "summary": "A student app: an endless feed of opportunities, fairly paid jobs, a Learn feed, a college roadmap, an ATS check and a profile that becomes a CV.",
+      "description": "Smart Sect is a discovery layer for student life. Home is an endless For you feed of scholarships, internships, jobs, government schemes and courses matched to each student's interests; jobs come with fair pay floors and interview slots; a roadmap plans every year of college; and the profile doubles as a CV.",
+      "problem": "Good opportunities are scattered across social groups, portals and word of mouth. Many students never see the ones that could shape their direction, and student jobs are easy to underpay.",
+      "approach": "A student-first Flutter app with its own design kit, Vivid: bright tone tiles with drawn scenes, heavy Inter type, light and dark themes and motion that respects reduced-motion settings, on an Appwrite backend.",
+      "features": [
+        "An endless For you feed matched to each student's interests, shown as drawn, colour-coded tiles",
+        "Jobs with interview slots in your own time zone and a two-application limit",
+        "Fair pay floors per country: posts that pay below the floor are blocked",
+        "A year-by-year college roadmap of skills, projects and courses",
+        "An on-device ATS resume check that scores a resume and lists fixes",
+        "A profile that works like a portfolio and exports a PDF CV"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Appwrite",
+        "FCM",
+        "Google Play Billing",
+        "Razorpay"
+      ],
+      "links": [
+        {
+          "label": "Live preview",
+          "url": "https://smartsectpreview-nine.vercel.app/"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-hero.webp",
+          "caption": "Home on a laptop and a phone"
+        },
+        {
+          "file": "02-fan.webp",
+          "caption": "Five screens, one design kit"
+        },
+        {
+          "file": "03-perspective.webp",
+          "caption": "Learn, jobs and the roadmap"
+        },
+        {
+          "file": "04-phone-to-desktop.webp",
+          "caption": "From phone to desktop"
+        },
+        {
+          "file": "05-light-dark.webp",
+          "caption": "Light and dark themes"
+        },
+        {
+          "file": "06-feat-opportunities.webp",
+          "caption": "Opportunities matched to your interests"
+        },
+        {
+          "file": "07-feat-jobs.webp",
+          "caption": "Jobs with fair pay floors"
+        },
+        {
+          "file": "08-feat-learn.webp",
+          "caption": "A full-screen, swipeable Learn feed"
+        },
+        {
+          "file": "09-feat-roadmap.webp",
+          "caption": "A college roadmap, year by year"
+        },
+        {
+          "file": "10-feat-ats.webp",
+          "caption": "On-device ATS resume check"
+        },
+        {
+          "file": "11-feat-profile.webp",
+          "caption": "A profile that doubles as a CV"
+        },
+        {
+          "file": "12-screen-home.webp",
+          "caption": "Home",
+          "phone": true
+        },
+        {
+          "file": "13-screen-jobs.webp",
+          "caption": "Jobs",
+          "phone": true
+        },
+        {
+          "file": "14-screen-roadmap.webp",
+          "caption": "Roadmap",
+          "phone": true
+        },
+        {
+          "file": "15-screen-profile.webp",
+          "caption": "Profile",
+          "phone": true
+        },
+        {
+          "file": "16-screen-ats.webp",
+          "caption": "ATS check",
+          "phone": true
+        },
+        {
+          "file": "17-screen-learn.webp",
+          "caption": "Learn",
+          "phone": true
+        }
+      ]
+    },
+    {
+      "slug": "madhura",
+      "name": "Madhura",
+      "tagline": "Plan the hour. Stay with it.",
+      "category": "Desktop app",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kind": "product",
+      "status": "Released · v2.1",
+      "accent": "#7A86FF",
+      "featured": true,
+      "summary": "A calm desktop focus companion: decide what the next hour is for, then let Madhura quietly help you stay with it.",
+      "description": "Madhura asks you to name one thing and pick a length before you start. Press Lock in and the window steps aside to a small floating timer, and about every seven minutes a quiet check-in asks whether you are still on it. Version 2.0 is a complete rebuild with habits, insights and a daily wrap-up.",
+      "problem": "An hour slips away easily when nobody decided what it was for. The gap between planning a day and being present for it is where good intentions disappear.",
+      "approach": "Plan one block at a time, check in gently and count only the time you actually focused. Panels never take the keyboard, and data stays on your computer: no account, no cloud, no telemetry.",
+      "features": [
+        "Plan one block: 15m to 90m, or a custom 5–240 minutes",
+        "A quiet check-in about every 7 minutes: Focused or Focusing back",
+        "A floating mini timer that never takes keyboard focus",
+        "Planning nudges between blocks: gentle, firm or off",
+        "Habits with cues and forgiving streaks",
+        "Insights over 7 days, 30 days or 12 weeks, with CSV export"
+      ],
+      "stack": [
+        "Python",
+        "PySide6",
+        "pytest-qt",
+        "PyInstaller",
+        "GitHub Actions"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/Madhura"
+        },
+        {
+          "label": "Download",
+          "url": "https://github.com/snehccurry/Madhura/releases/latest"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-hero.webp",
+          "caption": "A focus session on a laptop"
+        },
+        {
+          "file": "02-plan-your-next-hour.webp",
+          "caption": "Decide what the next hour is for"
+        },
+        {
+          "file": "03-check-ins.webp",
+          "caption": "Check-ins keep you honest"
+        },
+        {
+          "file": "04-habits.webp",
+          "caption": "Small habits, big results"
+        },
+        {
+          "file": "05-insights.webp",
+          "caption": "Insights in light and dark"
+        },
+        {
+          "file": "06-accountability.webp",
+          "caption": "Gentle, Firm or Strict nudges"
+        },
+        {
+          "file": "07-windows-macos-linux.webp",
+          "caption": "On Windows, macOS and Linux"
+        },
+        {
+          "file": "08-plan-your-next-hour.webp",
+          "caption": "The Focus page"
+        },
+        {
+          "file": "09-session-complete.webp",
+          "caption": "Session complete"
+        },
+        {
+          "file": "10-habits.webp",
+          "caption": "Habits by time of day"
+        },
+        {
+          "file": "11-insights.webp",
+          "caption": "30-day insights and heatmap"
+        },
+        {
+          "file": "12-light-theme.webp",
+          "caption": "Light theme"
+        }
+      ]
+    },
+    {
+      "slug": "pc-cooler",
+      "name": "PC Cooler",
+      "tagline": "Cool and quiet when you don't need the power.",
+      "category": "Desktop app",
+      "platforms": [
+        "Windows 10",
+        "Windows 11"
+      ],
+      "kind": "product",
+      "status": "Open source · v2.1",
+      "accent": "#5CC8FF",
+      "featured": true,
+      "summary": "A Windows app with named cooling modes, switched by hotkey, that trades CPU speed for heat gradually.",
+      "description": "PC Cooler 2.0 turns the original cooling script into a desktop app. Pick a mode (Arctic for silence, Focus for work, Turbo for games, Auto, or Glide) or make your own, and switch with a global hotkey. Glide follows the CPU load and moves the limit in small steps: fast up, slow down.",
+      "problem": "A laptop does not need full turbo for every task, but the settings that matter are buried in Windows power plans and hard switches feel abrupt.",
+      "approach": "A PySide6 app that owns its own power plan, tunes the CPU limit, boost, cooling policy and energy preference, ramps changes softly and restores your plan when it quits.",
+      "features": [
+        "Named modes: Arctic, Focus, Glide, Turbo and Auto, plus your own",
+        "Global hotkeys with an on-screen toast, even mid-game",
+        "Glide ramps the CPU limit softly instead of hard switching",
+        "App rules: start a game and Turbo takes over by itself",
+        "Share your plans with a short code",
+        "Local insights: time in each mode, cool time and temperatures"
+      ],
+      "stack": [
+        "Python",
+        "PySide6",
+        "psutil",
+        "pywin32",
+        "SQLite"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/PC-cooler"
+        },
+        {
+          "label": "Download",
+          "url": "https://github.com/snehccurry/PC-cooler/releases/latest"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-hero.webp",
+          "caption": "Full speed when you need it"
+        },
+        {
+          "file": "02-modes.webp",
+          "caption": "A mode for every kind of work"
+        },
+        {
+          "file": "03-glide.webp",
+          "caption": "Glide: fast when you need it, cool when you don't"
+        },
+        {
+          "file": "04-mode-editor-and-hotkeys.webp",
+          "caption": "Make your own modes, switch with a hotkey"
+        },
+        {
+          "file": "05-app-rules.webp",
+          "caption": "App rules switch modes for you"
+        },
+        {
+          "file": "06-insights.webp",
+          "caption": "See what it did, in light or dark"
+        },
+        {
+          "file": "07-cpu-range.webp",
+          "caption": "Set the minimum and maximum per mode"
+        },
+        {
+          "file": "08-automatic-game-mode.webp",
+          "caption": "Start a game, Turbo takes over"
+        },
+        {
+          "file": "09-share-plans.webp",
+          "caption": "Share your plans with a code"
+        },
+        {
+          "file": "10-dashboard.webp",
+          "caption": "The dashboard"
+        },
+        {
+          "file": "11-light-theme.webp",
+          "caption": "Light theme"
+        }
+      ]
+    },
+    {
+      "slug": "workspace-manager",
+      "name": "Workspace Manager",
+      "tagline": "Your virtual desktops, one click or one key away.",
+      "category": "Desktop app",
+      "platforms": [
+        "Windows 11"
+      ],
+      "kind": "product",
+      "status": "Open source · v2.0",
+      "accent": "#1E9BD7",
+      "featured": true,
+      "summary": "Named Windows 11 desktops with a floating dock, global shortcuts, a Stream Deck–style macro deck, OBS scenes and a command line.",
+      "description": "Workspace Manager gives each kind of work its own named virtual desktop (Code, Browser, Chat, Music) and makes it quick to jump between them. Version 2.0 rebuilds the original Tkinter dock as a full desktop app.",
+      "problem": "Windows 11 has virtual desktops, but getting around them is clumsy: Ctrl+Win+Arrow only goes left or right, and \"Desktop 3\" says nothing about what's on it.",
+      "approach": "A PySide6 app built on VirtualDesktopAccessor, with a floating dock, Ctrl+Alt+1…9 shortcuts, a macro deck, one-click workspaces, OBS WebSocket scene switching and a wsm command line.",
+      "features": [
+        "A floating dock that shows every desktop by name",
+        "Ctrl+Alt+1…9, or a mouse button that brings the dock to your pointer",
+        "A macro deck: switch desktop, change the OBS scene, press a shortcut",
+        "Workspaces that open your apps, sites and folders in one click",
+        "A quick panel with keep-awake, focus, mute and performance",
+        "Private insights: where your time goes, as a weekly heatmap"
+      ],
+      "stack": [
+        "Python",
+        "PySide6",
+        "VirtualDesktopAccessor",
+        "OBS WebSocket",
+        "CLI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/Workspace-Manager"
+        },
+        {
+          "label": "Download",
+          "url": "https://github.com/snehccurry/Workspace-Manager/releases/latest"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-hero.webp",
+          "caption": "Your virtual desktops, one click away"
+        },
+        {
+          "file": "02-dock-and-desktops.webp",
+          "caption": "Every desktop by name"
+        },
+        {
+          "file": "03-quick-panel.webp",
+          "caption": "A quick panel beside the dock"
+        },
+        {
+          "file": "04-macro-deck.webp",
+          "caption": "A macro deck for the things you do every day"
+        },
+        {
+          "file": "05-workspaces-and-obs.webp",
+          "caption": "Workspaces and OBS scenes"
+        },
+        {
+          "file": "06-insights.webp",
+          "caption": "See where your time goes"
+        },
+        {
+          "file": "07-shortcuts-and-cli.webp",
+          "caption": "Global shortcuts and a command line"
+        },
+        {
+          "file": "08-desktops-and-dock.webp",
+          "caption": "Desktops page"
+        },
+        {
+          "file": "09-macro-deck.webp",
+          "caption": "Macro deck overlay"
+        },
+        {
+          "file": "10-light-theme.webp",
+          "caption": "Light theme"
+        }
+      ]
+    },
+    {
+      "slug": "smart-sect-web",
+      "name": "Smart Sect Web",
+      "tagline": "Pages that read like stories.",
+      "category": "Website & portals",
+      "platforms": [
+        "Web"
+      ],
+      "kind": "product",
+      "status": "Building",
+      "accent": "#FF8A3D",
+      "featured": false,
+      "summary": "The Smart Sect website and portals, built with Flutter for the web: a public site told as stories, plus employee, college and advertiser portals.",
+      "description": "Every public page reads as a story told in full-width sections: an opening poster, chapters with drawn scenes, timelines, statements and a closing call to action. Behind sign-in sit three portals, each opening on a dashboard.",
+      "problem": "A student product needs to earn the trust of students, colleges and advertisers at once, and a grid of feature cards does not explain anything.",
+      "approach": "Story building blocks (splits, journeys, statements, showcases, FAQs) with scroll-driven reveals, a timeline that fills as you scroll and paint-only parallax that never rebuilds the page.",
+      "features": [
+        "20+ public pages, from How it works to the press kit",
+        "Scroll-driven reveals, timelines and parallax",
+        "Employee, college admin and advertiser portals",
+        "Light and dark themes with the Vivid design kit",
+        "Forms that open the visitor's email app, no backend needed",
+        "Full reduced-motion support"
+      ],
+      "stack": [
+        "Flutter Web",
+        "Dart",
+        "Vivid design kit",
+        "Lucide icons"
+      ],
+      "links": [
+        {
+          "label": "Live preview",
+          "url": "https://smartsectpreview-nine.vercel.app/"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-hero.webp",
+          "caption": "Get smarter. Never miss out."
+        },
+        {
+          "file": "02-story-pages.webp",
+          "caption": "Pages as stories"
+        },
+        {
+          "file": "03-story-how-it-works.webp",
+          "caption": "How it works, as a week in a student's life"
+        },
+        {
+          "file": "04-story-desktop.webp",
+          "caption": "Story sections on desktop"
+        },
+        {
+          "file": "05-portals.webp",
+          "caption": "Employee, college and advertiser portals"
+        },
+        {
+          "file": "06-college-portal.webp",
+          "caption": "The college admin portal"
+        },
+        {
+          "file": "07-light-dark-desktop.webp",
+          "caption": "Light and dark"
+        }
+      ]
+    },
+    {
+      "slug": "duefree",
+      "name": "Duefree",
+      "tagline": "Your group chat can stop doing maths.",
+      "category": "Client website",
+      "platforms": [
+        "Web"
+      ],
+      "kind": "client",
+      "status": "Live · duefree.co.uk",
+      "accent": "#2DD47E",
+      "featured": true,
+      "summary": "The public website for Duefree, a bill-splitting and spending app, with a split calculator you can try right in the page.",
+      "description": "Duefree tracks what you spend and splits bills with housemates, partners and friends. I built its public website: a landing page with real app screens, a split calculator that works in the page, and plain answers about cost and privacy, plus support, press and policy pages.",
+      "problem": "A new app needs a website that explains it quickly and earns trust: what it does, what it costs and what happens to your data.",
+      "approach": "Lead with the app's promise and real screens, let visitors try a split in the browser, then answer the practical questions one at a time.",
+      "features": [
+        "A \"Try a split\" calculator whose shares always add up, odd pennies included",
+        "A Track. Split. Settle. walkthrough",
+        "A gallery of real app screens from a sample account",
+        "A colour picker that re-themes the page to preview premium themes",
+        "Pricing, privacy, FAQ, press and policy pages",
+        "Layouts that work on phones and desktops"
+      ],
+      "stack": [
+        "Web",
+        "Responsive design",
+        "Interactive calculator"
+      ],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://duefree.co.uk"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-home-desktop.webp",
+          "caption": "The landing page on desktop"
+        },
+        {
+          "file": "02-home-phone.webp",
+          "caption": "The landing page on a phone",
+          "phone": true
+        },
+        {
+          "file": "03-app-screens.webp",
+          "caption": "Real screens, demo account"
+        },
+        {
+          "file": "04-try-a-split.webp",
+          "caption": "Go on, try to break it"
+        },
+        {
+          "file": "05-how-it-works.webp",
+          "caption": "Track. Split. Settle."
+        },
+        {
+          "file": "06-pricing-and-plus.webp",
+          "caption": "Free today. Plus is optional."
+        },
+        {
+          "file": "07-privacy.webp",
+          "caption": "No bank login. No ads. No tracking SDKs."
+        },
+        {
+          "file": "08-try-a-split-phone.webp",
+          "caption": "The calculator on a phone",
+          "phone": true
+        }
+      ]
+    },
+    {
+      "slug": "longai",
+      "name": "Longai Industries",
+      "tagline": "Ideas into useful things.",
+      "category": "Studio website",
+      "platforms": [
+        "Web"
+      ],
+      "kind": "product",
+      "status": "Live",
+      "accent": "#C9A86A",
+      "featured": false,
+      "summary": "The website of my independent studio: products, experiments and ventures, each with an honest status and a full case study.",
+      "description": "Longai is a home for ideas, products, experiments and businesses built around one belief: useful things should make the world a little better. The site presents every project with its real status (released, open source, building, concept or venture) and claims nothing that can't be backed up.",
+      "problem": "A studio with desktop apps, mobile apps, client sites and concepts needs one place that explains all of them clearly, on any screen.",
+      "approach": "An editorial, dark site with project pages generated from one content file, screenshot galleries, a contact card with copy buttons and smooth, reduced-motion-aware scrolling.",
+      "features": [
+        "Project pages generated from a single content file",
+        "Screenshot galleries with captions for every product",
+        "Contact card with call, WhatsApp, email and copy buttons",
+        "Multiple themes and motion that respects system settings",
+        "Deployed on Cloudflare Pages"
+      ],
+      "stack": [
+        "TypeScript",
+        "Vite",
+        "HTML & CSS",
+        "Cloudflare Pages"
+      ],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://longai-industries.pages.dev/"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-home-desktop.webp",
+          "caption": "We build things that matter"
+        },
+        {
+          "file": "02-home-phone.webp",
+          "caption": "Home on a phone",
+          "phone": true
+        },
+        {
+          "file": "03-work-desktop.webp",
+          "caption": "Different problems. Different forms."
+        },
+        {
+          "file": "04-project-madhura-desktop.webp",
+          "caption": "A project page"
+        },
+        {
+          "file": "05-project-smart-sect-desktop.webp",
+          "caption": "Smart Sect case study"
+        },
+        {
+          "file": "06-contact-desktop.webp",
+          "caption": "Start with a conversation"
+        }
+      ]
+    },
+    {
+      "slug": "heema",
+      "name": "Heema",
+      "tagline": "A modern GUI library for Tkinter.",
+      "category": "Open-source library",
+      "platforms": [
+        "Python",
+        "Windows"
+      ],
+      "kind": "experiment",
+      "status": "Open source · MIT",
+      "accent": "#E0B04A",
+      "featured": false,
+      "summary": "A Windows-style skin for Tkinter, with modern UI elements, scrollable frames and a new set of buttons, so small Python tools look current.",
+      "description": "Heema gives Python and Tkinter interfaces a Windows 10-inspired visual language: modern widgets, scrollable frames and buttons that make beautiful apps faster to build, apps that not only look great but perform too.",
+      "problem": "Useful utilities stay awkward to use long after they become part of someone's daily workflow.",
+      "approach": "A reusable interface layer for Python desktop apps with familiar patterns and a clearer visual hierarchy.",
+      "features": [
+        "Modern buttons and inputs",
+        "Scrollable frames",
+        "Windows-style look and feel",
+        "Drop-in for existing Tkinter apps"
+      ],
+      "stack": [
+        "Python",
+        "Tkinter"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/Heema"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-heema.webp",
+          "caption": "An app built with Heema"
+        }
+      ]
+    },
+    {
+      "slug": "embloof",
+      "name": "VhelpResQ",
+      "tagline": "Help when the network is gone.",
+      "category": "Emergency app",
+      "platforms": [
+        "Desktop",
+        "Offline"
+      ],
+      "kind": "experiment",
+      "status": "Concept",
+      "accent": "#E5484D",
+      "featured": false,
+      "summary": "An offline emergency app with instructions for natural disasters and war-like situations, plus a help-centre dashboard concept (Embloof).",
+      "description": "VhelpResQ is loaded with instructions for what to do during an earthquake, cyclone, landslide or conflict, and works without a connection. The Embloof dashboard concept brings local forecasts and hazard information into one view.",
+      "problem": "During difficult conditions, important information is scattered across sources, and often there is no network to reach them.",
+      "approach": "A single, legible offline interface for forecasts, hazard categories and emergency instructions, with help links close at hand.",
+      "features": [
+        "Works offline",
+        "Hazard categories: cyclones, landslides, earthquakes and more",
+        "Hourly and daily forecasts",
+        "Emergency help links"
+      ],
+      "stack": [
+        "Python",
+        "Desktop UI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/vhelp-ResQMe"
+        }
+      ],
+      "images": [
+        {
+          "file": "02-embloof.webp",
+          "caption": "The help-centre dashboard"
+        },
+        {
+          "file": "01-dashboard.webp",
+          "caption": "Forecasts and hazards"
+        }
+      ]
+    },
+    {
+      "slug": "suteble",
+      "name": "Suteble",
+      "tagline": "Furniture, presented with care.",
+      "category": "Venture · commerce",
+      "platforms": [
+        "Web"
+      ],
+      "kind": "venture",
+      "status": "Venture",
+      "accent": "#B88A5A",
+      "featured": false,
+      "summary": "A furniture brand and digital storefront built around useful objects and considered presentation.",
+      "description": "Suteble sits at the intersection of commerce, product presentation and physical space. The storefront translates the character of furniture into a coherent online experience.",
+      "problem": "A storefront should help people understand an object's character and value, not simply place it in a grid.",
+      "approach": "A brand-led web experience that puts products, materials and context ahead of interface noise.",
+      "features": [
+        "Brand-led storefront",
+        "Room imagery and categories",
+        "Product storytelling"
+      ],
+      "stack": [
+        "Web",
+        "Brand systems",
+        "E-commerce"
+      ],
+      "links": [
+        {
+          "label": "Visit site",
+          "url": "https://suteble.com"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-storefront.webp",
+          "caption": "The Suteble storefront"
+        }
+      ]
+    },
+    {
+      "slug": "assure-acres",
+      "name": "Assure Acres",
+      "tagline": "Property discovery, made clear.",
+      "category": "Venture · real estate",
+      "platforms": [
+        "Web"
+      ],
+      "kind": "venture",
+      "status": "Venture",
+      "accent": "#4C8BF5",
+      "featured": false,
+      "summary": "A real-estate web presence focused on making property discovery feel clear and grounded.",
+      "description": "Property decisions are consequential, so the experience should be easy to understand and should not bury relevant details under decoration.",
+      "problem": "Real-estate discovery often has too much noise and not enough confidence-building information.",
+      "approach": "A web presence with clear hierarchy and direct presentation to help people explore the offering.",
+      "features": [
+        "Clear architectural hero",
+        "Direct, honest presentation",
+        "Enquiry-first layout"
+      ],
+      "stack": [
+        "Web design",
+        "Real estate"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/assure_acres"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-website.webp",
+          "caption": "The Assure Acres website"
+        }
+      ]
+    },
+    {
+      "slug": "spacia",
+      "name": "Spacia",
+      "tagline": "A secured space for your data.",
+      "category": "Desktop app",
+      "platforms": [
+        "Windows"
+      ],
+      "kind": "experiment",
+      "status": "Open source",
+      "accent": "#FF5A5A",
+      "featured": false,
+      "summary": "A secured-space desktop experiment: exploring how security tools can feel approachable instead of intimidating.",
+      "description": "Spacia is an experiment in making security software less intimidating, with a calm desktop interface that keeps what matters in plain view.",
+      "problem": "Security tools often feel like they are built for experts only.",
+      "approach": "A calm, visual desktop interface for security-minded workflows.",
+      "features": [
+        "Desktop-first interface",
+        "Security-minded experiment",
+        "Open source on GitHub"
+      ],
+      "stack": [
+        "Python",
+        "Desktop UI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/Spacia"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-secured_space.webp",
+          "caption": "The Spacia dashboard"
+        }
+      ]
+    },
+    {
+      "slug": "scifi-notes",
+      "name": "Sci-fi Notes",
+      "tagline": "Notes with a little atmosphere.",
+      "category": "Desktop app",
+      "platforms": [
+        "Windows"
+      ],
+      "kind": "experiment",
+      "status": "Open source",
+      "accent": "#9AA7B8",
+      "featured": false,
+      "summary": "A notes app with a sci-fi mood: a small experiment in giving a utility some atmosphere.",
+      "description": "A small experiment in giving a utility a mood: a notes app that feels like a cockpit instead of a spreadsheet.",
+      "problem": "Note apps are useful but rarely a pleasure to open.",
+      "approach": "A themed writing surface on a simple notes core.",
+      "features": [
+        "Notes, with a mood",
+        "Image backdrops",
+        "Open source on GitHub"
+      ],
+      "stack": [
+        "Python",
+        "Tkinter"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/snehccurry/Scifinotesapp"
+        }
+      ],
+      "images": [
+        {
+          "file": "01-notes.webp",
+          "caption": "The writing surface"
+        }
+      ]
+    }
+  ]
+}
